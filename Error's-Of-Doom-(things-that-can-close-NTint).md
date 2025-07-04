@@ -1,4 +1,4 @@
-1. PhsX when there's no NVIDIA card
+1. PhysX when there's no NVIDIA card
 2. Lag (a lot)
 3. Older games _like_ Bioshock.
 4. crashing your computer.
