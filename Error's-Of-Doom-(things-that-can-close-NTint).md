@@ -21,3 +21,4 @@ Bindings=(Name="NumPadNine",Command="FOV 110",Control=False,Shift=False,Alt=Fals
 10. editing the files. WHY WOULD YOU DO THAT
 11. combining PhsX code and PXI or TNI code together. It just makes a junkload of not-needed files that make your computer slower.
 12. v0.1.3 has an error, and that is rendering a wall texture on a door.
+13. the latest version (v0.1.4) has a problem where sometimes the dynamic lighing reflects off things and brightens your screen by 12%
