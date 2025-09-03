@@ -20,4 +20,4 @@ Bindings=(Name="NumPadEight",Command="FOV 105",Control=False,Shift=False,Alt=Fal
 Bindings=(Name="NumPadNine",Command="FOV 110",Control=False,Shift=False,Alt=False)
 10. editing the files. WHY WOULD YOU DO THAT
 11. combining PhsX code and PXI or TNI code together. It just makes a junkload of not-needed files that make your computer slower.
-12. the new update has an error, and that is rendering a wall texture on a door.
+12. v0.1.3 has an error, and that is rendering a wall texture on a door.
